@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-03-12T11:00:42.987111+00:00",
+  "campaign": {
+    "campaign_name": "diggpostfactory-traffic-p0",
+    "brand": "DiggPostFactory",
+    "product": "DiggPostFactory AI - Viral Content Generator",
+    "persona_key": "content-creator-marketer",
+    "platform": "tiktok",
+    "format": "slideshow",
+    "offer": "Show how DiggPostFactory AI creates viral content that gets featured on Digg and drives massive traffic.",
+    "target_problem": "creating viral content is hard, time-consuming, and unpredictable",
+    "cta": "Try DiggPostFactory AI now and get your content featured on Digg",
+    "target_url": "https://diggpostfactory.ai",
+    "niche": "content-creation",
+    "tags": [
+      "digg",
+      "viralcontent",
+      "contentcreation",
+      "ai",
+      "marketing",
+      "socialmedia",
+      "trending"
+    ],
+    "daily_quota": 3,
+    "proof_points": [
+      "DiggPostFactory AI analyzes trending patterns to predict viral content",
+      "Automatically formats content for Digg's algorithm",
+      "Users have gotten content featured on Digg homepage",
+      "Saves hours of manual research and formatting"
+    ]
+  },
+  "selected_prompt": {
+    "id": "synthetic-default",
+    "topic": "creating viral content is hard, time-consuming, and unpredictable",
+    "niche": "content-creation",
+    "platform": "tiktok",
+    "format": "slideshow",
+    "scene_json": {
+      "setting": "high-contrast command center with multiple operator screens and a vertical phone mockup in frame",
+      "characters": [
+        "confident founder-operator",
+        "AI control room visualized as clean dashboards and task receipts"
+      ],
+      "camera": "portrait 9:16, cinematic but product-clear",
+      "style": "precise, premium, operational, realistic UI overlays",
+      "emotion": "controlled urgency",
+      "product_focus": "DiggPostFactory AI - Viral Content Generator"
+    },
+    "hook_template": "Everyone is hyping {{topic}}. Nobody is fixing {{problem}}.",
+    "caption_template": "If you run {{topic}} raw, you inherit the chaos. Garfield built the control layer.",
+    "tags": [
+      "digg",
+      "viralcontent",
+      "contentcreation",
+      "ai",
+      "marketing",
+      "socialmedia",
+      "trending"
+    ],
+    "performance_score": 0,
+    "_selection_reason": "No prompt rows supplied; used synthetic fallback row from campaign spec."
+  },
+  "locked_scene": {
+    "setting": "high-contrast command center with multiple operator screens and a vertical phone mockup in frame",
+    "characters": [
+      "confident founder-operator",
+      "AI control room visualized as clean dashboards and task receipts"
+    ],
+    "camera": "portrait 9:16, cinematic but product-clear",
+    "style": "precise, premium, operational, realistic UI overlays",
+    "emotion": "controlled urgency",
+    "product_focus": "DiggPostFactory AI - Viral Content Generator"
+  },
+  "storyboard": [
+    {
+      "slide": 1,
+      "beat": "hook",
+      "overlay_text": "Everyone is hyping OpenClaw. Almost nobody is running it like an operating system.",
+      "speaker_note": "Drive home the hook in one sentence tied to creating viral content is hard, time-consuming, and unpredictable.",
+      "image_prompt": "Use the same base scene architecture: {\"setting\": \"high-contrast command center with multiple operator screens and a vertical phone mockup in frame\", \"characters\": [\"confident founder-operator\", \"AI control room visualized as clean dashboards and task receipts\"], \"camera\": \"portrait 9:16, cinematic but product-clear\", \"style\": \"precise, premium, operational, realistic UI overlays\", \"emotion\": \"controlled urgency\", \"product_focus\": \"DiggPostFactory AI - Viral Content Generator\"}. Slide 1 focuses on hook. Camera variant: hero frame, straight-on. Show legible product-oriented UI cues, cinematic lighting, 9:16 portrait composition, and tasteful text-overlay safe space for: 'Everyone is hyping OpenClaw. Almost nobody is running it like an operating system.'."
+    },
+    {
+      "slide": 2,
+      "beat": "problem",
+      "overlay_text": "The raw stack breaks on cost, memory, safety, and drift.",
+      "speaker_note": "Drive home the problem in one sentence tied to creating viral content is hard, time-consuming, and unpredictable.",
+      "image_prompt": "Use the same base scene architecture: {\"setting\": \"high-contrast command center with multiple operator screens and a vertical phone mockup in frame\", \"characters\": [\"confident founder-operator\", \"AI control room visualized as clean dashboards and task receipts\"], \"camera\": \"portrait 9:16, cinematic but product-clear\", \"style\": \"precise, premium, operational, realistic UI overlays\", \"emotion\": \"controlled urgency\", \"product_focus\": \"DiggPostFactory AI - Viral Content Generator\"}. Slide 2 focuses on problem. Camera variant: closer crop, dashboard emphasis. Show legible product-oriented UI cues, cinematic lighting, 9:16 portrait composition, and tasteful text-overlay safe space for: 'The raw stack breaks on cost, memory, safety, and drift.'."
+    },
+    {
+      "slide": 3,
+      "beat": "escalation",
+      "overlay_text": "That is why most 'AI business' demos die as soon as the provider rate-limits or a skill goes bad.",
+      "speaker_note": "Drive home the escalation in one sentence tied to creating viral content is hard, time-consuming, and unpredictable.",
+      "image_prompt": "Use the same base scene architecture: {\"setting\": \"high-contrast command center with multiple operator screens and a vertical phone mockup in frame\", \"characters\": [\"confident founder-operator\", \"AI control room visualized as clean dashboards and task receipts\"], \"camera\": \"portrait 9:16, cinematic but product-clear\", \"style\": \"precise, premium, operational, realistic UI overlays\", \"emotion\": \"controlled urgency\", \"product_focus\": \"DiggPostFactory AI - Viral Content Generator\"}. Slide 3 focuses on escalation. Camera variant: angled view, pressure building. Show legible product-oriented UI cues, cinematic lighting, 9:16 portrait composition, and tasteful text-overlay safe space for: 'That is why most 'AI business' demos die as soon as the provider rate-limits or a skill goes bad.'."
+    },
+    {
+      "slide": 4,
+      "beat": "system-answer",
+      "overlay_text": "DiggPostFactory wraps DiggPostFactory AI - Viral Content Generator around the runtime so the work survives the chaos.",
+      "speaker_note": "Drive home the system-answer in one sentence tied to Show how DiggPostFactory AI creates viral content that gets featured on Digg and drives massive traffic..",
+      "image_prompt": "Use the same base scene architecture: {\"setting\": \"high-contrast command center with multiple operator screens and a vertical phone mockup in frame\", \"characters\": [\"confident founder-operator\", \"AI control room visualized as clean dashboards and task receipts\"], \"camera\": \"portrait 9:16, cinematic but product-clear\", \"style\": \"precise, premium, operational, realistic UI overlays\", \"emotion\": \"controlled urgency\", \"product_focus\": \"DiggPostFactory AI - Viral Content Generator\"}. Slide 4 focuses on system-answer. Camera variant: wider frame, system revealed. Show legible product-oriented UI cues, cinematic lighting, 9:16 portrait composition, and tasteful text-overlay safe space for: 'DiggPostFactory wraps DiggPostFactory AI - Viral Content Generator around the runtime so the work survives the chaos.'."
+    },
+    {
+      "slide": 5,
+      "beat": "proof",
+      "overlay_text": "DiggPostFactory AI analyzes trending patterns to predict viral content",
+      "speaker_note": "Drive home the proof in one sentence tied to creating viral content is hard, time-consuming, and unpredictable.",
+      "image_prompt": "Use the same base scene architecture: {\"setting\": \"high-contrast command center with multiple operator screens and a vertical phone mockup in frame\", \"characters\": [\"confident founder-operator\", \"AI control room visualized as clean dashboards and task receipts\"], \"camera\": \"portrait 9:16, cinematic but product-clear\", \"style\": \"precise, premium, operational, realistic UI overlays\", \"emotion\": \"controlled urgency\", \"product_focus\": \"DiggPostFactory AI - Viral Content Generator\"}. Slide 5 focuses on proof. Camera variant: tight crop on proof receipt. Show legible product-oriented UI cues, cinematic lighting, 9:16 portrait composition, and tasteful text-overlay safe space for: 'DiggPostFactory AI analyzes trending patterns to predict viral content'."
+    },
+    {
+      "slide": 6,
+      "beat": "cta",
+      "overlay_text": "Follow the build. Watch the demos. Install the safe stack -> https://diggpostfactory.ai.",
+      "speaker_note": "Drive home the cta in one sentence tied to creating viral content is hard, time-consuming, and unpredictable.",
+      "image_prompt": "Use the same base scene architecture: {\"setting\": \"high-contrast command center with multiple operator screens and a vertical phone mockup in frame\", \"characters\": [\"confident founder-operator\", \"AI control room visualized as clean dashboards and task receipts\"], \"camera\": \"portrait 9:16, cinematic but product-clear\", \"style\": \"precise, premium, operational, realistic UI overlays\", \"emotion\": \"controlled urgency\", \"product_focus\": \"DiggPostFactory AI - Viral Content Generator\"}. Slide 6 focuses on cta. Camera variant: clean CTA frame with product visible. Show legible product-oriented UI cues, cinematic lighting, 9:16 portrait composition, and tasteful text-overlay safe space for: 'Follow the build. Watch the demos. Install the safe stack -> https://diggpostfactory.ai.'."
+    }
+  ],
+  "caption": "Most people are not failing because OpenClaw is bad. They are failing because they are running it raw.\n\nDiggPostFactory AI - Viral Content Generator exists to fix creating viral content is hard, time-consuming, and unpredictable with routing, proof, safety, and memory.\n\nTry DiggPostFactory AI now and get your content featured on Digg",
+  "hashtags": [
+    "#Digg",
+    "#Viralcontent",
+    "#Contentcreation",
+    "#Ai",
+    "#Marketing",
+    "#Socialmedia",
+    "#Trending",
+    "#TikTokAI"
+  ],
+  "posting_package": {
+    "draft_only": true,
+    "platform": "tiktok",
+    "format": "slideshow",
+    "target_url": "https://diggpostfactory.ai",
+    "cta": "Try DiggPostFactory AI now and get your content featured on Digg"
+  }
+}
